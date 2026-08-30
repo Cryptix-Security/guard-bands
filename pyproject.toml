@@ -26,7 +26,7 @@ dev = [
   "httpx>=0.27",
   "hypothesis>=6.100",
   "mcp>=2,<3",
-  "mypy>=1.17,<2",
+  "mypy>=1.17,<3",
   "pytest>=8",
   "ruff>=0.12,<1",
 ]
